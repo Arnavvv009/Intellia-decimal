@@ -1,0 +1,55 @@
+<svg viewBox="0 0 1000 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyD4" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2d1c69"/>
+      <stop offset="100%" stop-color="#1b103c"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1000" height="400" fill="url(#skyD4)"/>
+
+  <line x1="80" y1="230" x2="920" y2="230" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="920,230 900,220 900,240" fill="#ffffff"/>
+
+  <g font-family="Nunito, sans-serif" font-weight="800" fill="#c4b5fd" font-size="14">
+    <circle cx="150" cy="230" r="6" fill="#4A90D9"/>
+    <text x="150" y="260" text-anchor="middle">0.000</text>
+
+    <circle cx="380" cy="230" r="6" fill="#A78BFA"/>
+    <text x="380" y="260" text-anchor="middle">4.235</text>
+
+    <circle cx="600" cy="230" r="8" fill="#ffbe1a"/>
+    <text x="600" y="260" text-anchor="middle" fill="#ffbe1a">4.253</text>
+
+    <circle cx="850" cy="230" r="6" fill="#34D399"/>
+    <text x="850" y="260" text-anchor="middle">9.999</text>
+  </g>
+
+  <!-- magnifying glass zoom motif -->
+  <g transform="translate(500,110)">
+    <circle cx="0" cy="0" r="45" fill="rgba(255,255,255,0.08)" stroke="#ffbe1a" stroke-width="4"/>
+    <line x1="32" y1="32" x2="60" y2="60" stroke="#ffbe1a" stroke-width="8" stroke-linecap="round"/>
+    <text x="0" y="8" text-anchor="middle" font-family="Nunito, sans-serif" font-size="20" font-weight="900" fill="#ffffff">4.235 &lt; 4.253</text>
+  </g>
+
+  <g transform="translate(500,300)">
+    <rect x="-160" y="0" width="320" height="50" rx="16" fill="#1b103c" stroke="#ffbe1a" stroke-width="2.5"/>
+    <text x="0" y="34" text-anchor="middle" font-family="Nunito, sans-serif" font-size="16" font-weight="800" fill="#ffbe1a">Compare hundredths when tenths match!</text>
+  </g>
+
+  <g transform="translate(150,300)">
+    <rect x="-40" y="-40" width="80" height="80" rx="16" fill="#2d1c69" stroke="#4d3b84" stroke-width="4"/>
+    <rect x="-33" y="-33" width="66" height="66" rx="10" fill="#1b103c"/>
+    <path d="M -20 -13 L -12 -13 M -16 -17 L -16 -9" stroke="#00f3ff" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 12 -13 L 20 -13 M 16 -17 L 16 -9" stroke="#00f3ff" stroke-width="3" stroke-linecap="round"/>
+    <path d="M -16 4 Q 0 18 16 4" fill="#ffbe1a" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+    <rect x="-5" y="-58" width="10" height="20" rx="3" fill="#4d3b84"/>
+    <circle cx="0" cy="-62" r="7" fill="#ffbe1a"/>
+    <rect x="-62" y="-48" width="12" height="38" rx="6" fill="#ff8a50" transform="rotate(45 -62 -48)"/>
+    <rect x="46" y="-48" width="12" height="38" rx="6" fill="#ff8a50" transform="rotate(-45 46 -48)"/>
+  </g>
+
+  <g fill="#ffbe1a" opacity="0.7">
+    <circle cx="60" cy="60" r="2.5"/>
+    <circle cx="920" cy="60" r="2.5"/>
+  </g>
+</svg>

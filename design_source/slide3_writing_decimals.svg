@@ -1,0 +1,51 @@
+<svg viewBox="0 0 1000 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyD3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2d1c69"/>
+      <stop offset="100%" stop-color="#1b103c"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1000" height="400" fill="url(#skyD3)"/>
+
+  <g transform="translate(90,50)">
+    <rect x="0" y="0" width="560" height="300" rx="18" fill="#fdf6e3" stroke="#21124a" stroke-width="4"/>
+    <rect x="0" y="0" width="30" height="300" rx="18" fill="#ffbe1a"/>
+    <circle cx="15" cy="45" r="6" fill="#1b103c"/>
+    <circle cx="15" cy="150" r="6" fill="#1b103c"/>
+    <circle cx="15" cy="255" r="6" fill="#1b103c"/>
+
+    <text x="70" y="55" font-family="Nunito, sans-serif" font-size="20" font-weight="900" fill="#2d1c69">Numeral:</text>
+    <text x="260" y="58" font-family="Nunito, sans-serif" font-size="26" font-weight="900" fill="#7c3aed">6.090</text>
+
+    <line x1="60" y1="85" x2="530" y2="85" stroke="#c4b5fd" stroke-width="2"/>
+
+    <text x="70" y="120" font-family="Nunito, sans-serif" font-size="20" font-weight="900" fill="#2d1c69">In words:</text>
+    <text x="70" y="155" font-family="Nunito, sans-serif" font-size="18" font-weight="700" fill="#1b103c">six point zero nine</text>
+    <text x="70" y="182" font-family="Nunito, sans-serif" font-size="16" font-weight="700" fill="#1b103c">(six and nine hundredths)</text>
+
+    <line x1="60" y1="205" x2="530" y2="205" stroke="#c4b5fd" stroke-width="2"/>
+
+    <text x="70" y="238" font-family="Nunito, sans-serif" font-size="20" font-weight="900" fill="#2d1c69">Expanded:</text>
+    <text x="70" y="270" font-family="Nunito, sans-serif" font-size="16" font-weight="700" fill="#059669">6 + 0.09</text>
+  </g>
+
+  <g transform="translate(760,150)">
+    <rect x="-45" y="0" width="90" height="90" rx="18" fill="#2d1c69" stroke="#4d3b84" stroke-width="4"/>
+    <rect x="-38" y="7" width="76" height="76" rx="12" fill="#1b103c"/>
+    <circle cx="-15" cy="35" r="7" fill="#00f3ff"/>
+    <circle cx="15" cy="35" r="7" fill="#00f3ff"/>
+    <path d="M -18 55 Q 0 68 18 55" stroke="#ffffff" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <rect x="-6" y="-24" width="12" height="24" rx="4" fill="#4d3b84"/>
+    <circle cx="0" cy="-28" r="8" fill="#ffbe1a"/>
+    <rect x="-70" y="15" width="14" height="55" rx="7" fill="#ff8a50" transform="rotate(35 -70 15)"/>
+    <rect x="-118" y="55" width="60" height="10" rx="5" fill="#ffbe1a" transform="rotate(-35 -118 55)"/>
+    <rect x="-30" y="88" width="18" height="30" rx="6" fill="#4d3b84"/>
+    <rect x="12" y="88" width="18" height="30" rx="6" fill="#4d3b84"/>
+  </g>
+
+  <g fill="#ffbe1a" opacity="0.7">
+    <circle cx="900" cy="60" r="3"/>
+    <circle cx="950" cy="120" r="2.5"/>
+    <circle cx="860" cy="300" r="2.5"/>
+  </g>
+</svg>
